@@ -1612,6 +1612,11 @@
       .obs-bullets li a:hover { color: #2563eb; text-decoration: underline; }
       /* 说理那段：与事实块之间留一口气，读者要知道"下面这句不是数" */
       .obs-ctx { margin: 18px 0 0; font-size: var(--t-md); line-height: var(--lh-loose); }
+      /* 小节标题（`heading` 块，2026-12-04 加）：整篇供稿靠它分层，
+         所以比正文大一档、加粗，并且与上一段之间留得比段间更大。刻度全取 token。 */
+      .obs-h { margin: 30px 0 6px; font-size: var(--t-lg); line-height: var(--lh-tight);
+        font-weight: 700; color: var(--fg); }
+      .obs-art .obs-h + .obs-ctx, .obs-art .obs-h + p { margin-top: 10px; }
       /* 读数边界：这是口径，不是正文，所以压成灰底面板、字号降一档 */
       .obs-cv { margin: 26px 0 0; padding: 14px 16px; border: 1px solid var(--line);
         border-radius: var(--r-md); background: var(--chip); }
@@ -2737,7 +2742,7 @@ a.jch-rrow:hover .jch-pc { color: var(--fg); }
   </head>
   <body data-phx-loc="60">
     <div data-phx-loc="61" class="wrap wide readw">
-      <!-- @caller lib/job720_web/controllers/observation_html/standalone.html.heex:62 (job720) --><!-- <Job720Web.ObservationHTML.article> lib/job720_web/controllers/observation_html.ex:61 (job720) --><style>.jch { margin: 4px 0 0; }
+      <!-- @caller lib/job720_web/controllers/observation_html/standalone.html.heex:62 (job720) --><!-- <Job720Web.ObservationHTML.article> lib/job720_web/controllers/observation_html.ex:100 (job720) --><style>.jch { margin: 4px 0 0; }
 .jch-t { font-size: 15px; font-weight: 700; margin: 0 0 4px; line-height: 1.35; color: var(--fg); }
 .jch-s { font-size: 11px; color: var(--dim); margin: 0 0 10px; line-height: 1.5; }
 .jch-f { font-size: 10.5px; color: var(--dim); margin: 8px 0 0; line-height: 1.55; opacity: .85; }
@@ -2841,241 +2846,237 @@ a.jch-rrow:hover .jch-pc { color: var(--fg); }
   .jch-motion .jch-arc, .jch-motion .jch-lb, .jch-motion .jch-pc { animation: none !important; }
 }
 </style>
-<style data-phx-loc="64">
+<style data-phx-loc="103">
   .obs-fig{margin:16px 0}
 </style>
-<article data-phx-loc="67" class="obs-art">
+<article data-phx-loc="106" class="obs-art">
   
-    <header data-phx-loc="69" class="head">
-      <p data-phx-loc="70" class="obs-kicker">
-        <a data-phx-loc="71" href="https://job720.com/observe?src=gh">岗位观察</a>
+    <header data-phx-loc="108" class="head">
+      <p data-phx-loc="109" class="obs-kicker">
+        <a data-phx-loc="110" href="https://job720.com/observe?src=gh">岗位观察</a>
       </p>
-      <h1 data-phx-loc="73">DeepSeek 30个坑位背后，藏着AI巨头的未来野心</h1>
-      <p data-phx-loc="74" class="blead">答案就藏在这30个坑位里。从杭州到北京，从算法研究员到数据工程师，从模型本体到算力系统——这不仅仅是一份招聘清单，更像是一张AI行业未来的蓝图。</p>
+      <h1 data-phx-loc="112">DeepSeek 30个坑位背后，藏着AI巨头的未来野心</h1>
+      <p data-phx-loc="113" class="blead">答案就藏在这30个坑位里。从杭州到北京，从算法研究员到数据工程师，从模型本体到算力系统——这不仅仅是一份招聘清单，更像是一张AI行业未来的蓝图。</p>
     </header>
   
 
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">一个被忽视的AI新贵，正在悄悄改变游戏规则</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">一个被忽视的AI新贵，正在悄悄改变游戏规则</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">2026年12月的一个清晨，当第一缕阳光洒进北京的办公室时，DeepSeek的招聘看板上出现了34条岗位信息。但当夜幕降临，这些信息却悄然发生着变化——30个真实坑位、4个跳转提示，而那些被撤下的岗位，正悄然透露着这家AI新贵的野心。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">2026年12月的一个清晨，当第一缕阳光洒进北京的办公室时，DeepSeek的招聘看板上出现了34条岗位信息。但当夜幕降临，这些信息却悄然发生着变化——30个真实坑位、4个跳转提示，而那些被撤下的岗位，正悄然透露着这家AI新贵的野心。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">你可能会问：DeepSeek到底在做什么？</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">你可能会问：DeepSeek到底在做什么？</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">答案就藏在这30个坑位里。从杭州到北京，从算法研究员到数据工程师，从模型本体到算力系统——这不仅仅是一份招聘清单，更像是一张AI行业未来的蓝图。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">30个坑位背后的秘密：一场结构化的进化</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">30个坑位背后的秘密：一场结构化的进化</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">当我们将DeepSeek的招聘数据拆解，你会发现一个令人惊讶的事实：</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">当我们将DeepSeek的招聘数据拆解，你会发现一个令人惊讶的事实：</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">7条研究岗位、9条系统工程岗、9条Agent与产品化方向，以及5条职能支持岗位</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">7条研究岗位、9条系统工程岗、9条Agent与产品化方向，以及5条职能支持岗位</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">这并非巧合。DeepSeek的布局清晰得令人惊叹——它把绝大多数资源都投向了模型制造者和算力执行者，而非商业化探索者。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">这并非巧合。DeepSeek的布局清晰得令人惊叹——它把绝大多数资源都投向了模型制造者和算力执行者，而非商业化探索者。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">更有趣的是，北京的6个岗位全部集中在研究与数据方向，而杭州24个岗位则涵盖了系统、工程和职能支持。这种地域分布并非随意，而是精准地为不同技术领域分配了明确的资源投入方向。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">更有趣的是，北京的6个岗位全部集中在研究与数据方向，而杭州24个岗位则涵盖了系统、工程和职能支持。这种地域分布并非随意，而是精准地为不同技术领域分配了明确的资源投入方向。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">应届生是DeepSeek的终极武器</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">应届生是DeepSeek的终极武器</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">在招的34条岗位中，22条明确标注为&quot;应届生&quot;；去掉那4条只剩跳转提示的，30个真实坑位里22条是应届，占比高达73%。在全行业普遍将招聘门槛设为&quot;1-3年经验&quot;的背景下，DeepSeek却选择了用应届生作为核心人才储备。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">在招的34条岗位中，22条明确标注为&quot;应届生&quot;；去掉那4条只剩跳转提示的，30个真实坑位里22条是应届，占比高达73%。在全行业普遍将招聘门槛设为&quot;1-3年经验&quot;的背景下，DeepSeek却选择了用应届生作为核心人才储备。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">这不仅仅是招聘策略的差异化，更是对整个AI行业生态的重新定义：</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">这不仅仅是招聘策略的差异化，更是对整个AI行业生态的重新定义：</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">他们不是在招人，而是在构建未来。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">他们不是在招人，而是在构建未来。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">更令人震撼的是：DeepSeek的岗位中没有一条明确提及薪资水平。当其他公司都在用薪酬数据来吸引人才时，DeepSeek选择了另一种方式——用技术实力和成长空间来打动候选人。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">更令人震撼的是：DeepSeek的岗位中没有一条明确提及薪资水平。当其他公司都在用薪酬数据来吸引人才时，DeepSeek选择了另一种方式——用技术实力和成长空间来打动候选人。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">从&quot;Agent Harness&quot;到&quot;RSI链路组件&quot;的技术进化</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">从&quot;Agent Harness&quot;到&quot;RSI链路组件&quot;的技术进化</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">一个被撤下的团队名称——Agent Harness，在DeepSeek的招聘体系中完成了华丽转身：</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">一个被撤下的团队名称——Agent Harness，在DeepSeek的招聘体系中完成了华丽转身：</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">原本作为独立团队存在的&quot;Harness&quot;被拆分，其职责分别归入了后训练（数据/算法）研究员和Agent平台开发工程师两个岗位。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">原本作为独立团队存在的&quot;Harness&quot;被拆分，其职责分别归入了后训练（数据/算法）研究员和Agent平台开发工程师两个岗位。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">而在这些新的JD中，一个关键词出现了——Recursive Self-Improvement（递归自我改进）。这是DeepSeek在招聘中首次明确使用这一行业内的前沿概念，而全站仅有7家公司提及过这个术语。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">而在这些新的JD中，一个关键词出现了——Recursive Self-Improvement（递归自我改进）。这是DeepSeek在招聘中首次明确使用这一行业内的前沿概念，而全站仅有7家公司提及过这个术语。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">这不是巧合，这是DeepSeek在技术路线上的明确表态：</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">这不是巧合，这是DeepSeek在技术路线上的明确表态：</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">它不仅关注模型本身，更致力于构建能自我进化、持续优化的AI系统。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">它不仅关注模型本身，更致力于构建能自我进化、持续优化的AI系统。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">从&quot;翻译需求&quot;到&quot;定义标准&quot;的角色跃迁</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">从&quot;翻译需求&quot;到&quot;定义标准&quot;的角色跃迁</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">在DeepSeek的岗位变迁中，一个显著的趋势是：数据产品经理正被专业领域的专家取代。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">在DeepSeek的岗位变迁中，一个显著的趋势是：数据产品经理正被专业领域的专家取代。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">曾经的三个内容域数据产品经理（创作、专业领域、情感智能）在10月30日被撤下，取而代之的是北京的Agent数据策略工程师和数仓基建工程师。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">曾经的三个内容域数据产品经理（创作、专业领域、情感智能）在10月30日被撤下，取而代之的是北京的Agent数据策略工程师和数仓基建工程师。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">这意味着什么？</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">这意味着什么？</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">DeepSeek不再需要&quot;翻译需求&quot;的人，而是要能定义什么是&quot;有价值的问题&quot;。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">DeepSeek不再需要&quot;翻译需求&quot;的人，而是要能定义什么是&quot;有价值的问题&quot;。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">在新岗位的JD中写道：</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">在新岗位的JD中写道：</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">&quot;在这里，你将定义有价值的问题，建立评判结果的标准。&quot;</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">&quot;在这里，你将定义有价值的问题，建立评判结果的标准。&quot;</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">这是技术演进的必然选择——当AI模型需要更高质量的数据支撑时，懂专业、能自定义的专家比泛化的产品经理更具价值。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">这是技术演进的必然选择——当AI模型需要更高质量的数据支撑时，懂专业、能自定义的专家比泛化的产品经理更具价值。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">算力与物理层的终极布局</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">算力与物理层的终极布局</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">在DeepSeek的岗位中，超算集群研发工程师这条信息虽然只有1800字，但目标明确：</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">在DeepSeek的岗位中，超算集群研发工程师这条信息虽然只有1800字，但目标明确：</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">从万卡集群走向数十万卡的未来。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">从万卡集群走向数十万卡的未来。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">配合着高性能分布式存储、编译器工程师、IDC数据中心等多个岗位，DeepSeek正在构建一个从算法到物理层的完整技术生态。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">配合着高性能分布式存储、编译器工程师、IDC数据中心等多个岗位，DeepSeek正在构建一个从算法到物理层的完整技术生态。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">更有意思的是，采购和财务岗位也出现在了招聘列表中。这表明DeepSeek已经开始为重资产投入做准备：</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">更有意思的是，采购和财务岗位也出现在了招聘列表中。这表明DeepSeek已经开始为重资产投入做准备：</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">它不再满足于模型的理论突破，而是要在物理基础设施上构建自己的护城河。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">它不再满足于模型的理论突破，而是要在物理基础设施上构建自己的护城河。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">行业对比：从&quot;千分之三点五&quot;到&quot;百倍应届密度&quot;</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">行业对比：从&quot;千分之三点五&quot;到&quot;百倍应届密度&quot;</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">在六家大模型公司合计的1,168条在招岗位中，DeepSeek的34条仅占2.9%。然而：</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">在六家大模型公司合计的1,168条在招岗位中，DeepSeek的34条仅占2.9%。然而：</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">它用千分之三点五的岗位数量，实现了全站AI岗位5倍的应届生密度。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">它用千分之三点五的岗位数量，实现了全站AI岗位5倍的应届生密度。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">这不仅是量级上的差异，更是策略上的颠覆性创新。当字节跳动用9855个岗位来招人，而DeepSeek只用34个时，它的选择却是用最核心的资源投向最有潜力的人才储备。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">这不仅是量级上的差异，更是策略上的颠覆性创新。当字节跳动用9855个岗位来招人，而DeepSeek只用34个时，它的选择却是用最核心的资源投向最有潜力的人才储备。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">未来已来：DeepSeek正在铺就一条&quot;自我进化&quot;的技术路径</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">未来已来：DeepSeek正在铺就一条&quot;自我进化&quot;的技术路径</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">在DeepSeek的招聘中，我们看到了三个明确的发展方向：</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">在DeepSeek的招聘中，我们看到了三个明确的发展方向：</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">1. 算力基础设施：从万卡到数十万卡，构建下一代AI计算平台</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">1. 算力基础设施：从万卡到数十万卡，构建下一代AI计算平台</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">2. 递归自我改进：将RSI框架引入技术体系，探索模型自进化路径</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">2. 递归自我改进：将RSI框架引入技术体系，探索模型自进化路径</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">3. 专业数据定义：从&quot;翻译者&quot;到&quot;标准制定者&quot;，重构AI训练的数据逻辑</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">3. 专业数据定义：从&quot;翻译者&quot;到&quot;标准制定者&quot;，重构AI训练的数据逻辑</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">这不是一个简单的招聘报告，而是一个正在发生的AI行业变革缩影。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">这不是一个简单的招聘报告，而是一个正在发生的AI行业变革缩影。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">最后的思考：DeepSeek的&quot;非典型&quot;招聘策略</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">最后的思考：DeepSeek的&quot;非典型&quot;招聘策略</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">当其他AI公司在产品化、商业化上大展拳脚时，DeepSeek选择了技术深度优先的策略：</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">当其他AI公司在产品化、商业化上大展拳脚时，DeepSeek选择了技术深度优先的策略：</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">- 30个真实坑位中，22条是应届生</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">- 30个真实坑位中，22条是应届生</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">- 7条研究岗位+9条系统工程，几乎占据了半壁江山</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">- 7条研究岗位+9条系统工程，几乎占据了半壁江山</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">- 从&quot;翻译需求&quot;到&quot;定义标准&quot;的角色转换</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">- 从&quot;翻译需求&quot;到&quot;定义标准&quot;的角色转换</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">这不仅仅是一份招聘清单，而是一个正在构建的AI未来世界。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">这不仅仅是一份招聘清单，而是一个正在构建的AI未来世界。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">DeepSeek的30个坑位，正以一种非传统的方式，定义着AI行业的未来。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">DeepSeek的30个坑位，正以一种非传统的方式，定义着AI行业的未来。</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">想要了解更多关于DeepSeek的招聘动态？</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">想要了解更多关于DeepSeek的招聘动态？</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">官方网站：https://www.deepseek.com</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">官方网站：https://www.deepseek.com</p>
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <p data-phx-loc="237" class="obs-ctx">这不仅是一份招聘报告，更是一个AI新纪元的序章。DeepSeek的30个坑位，正在悄然改写AI产业的未来。</p>
   <!-- </Job720Web.ObservationHTML.block> -->
   
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <p data-phx-loc="198" class="obs-ctx">这不仅是一份招聘报告，更是一个AI新纪元的序章。DeepSeek的30个坑位，正在悄然改写AI产业的未来。</p>
-  <!-- </Job720Web.ObservationHTML.block> -->
-  
-    <!-- @caller lib/job720_web/controllers/observation_html.ex:82 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:178 (job720) -->
-    <nav data-phx-loc="215" class="obs-links">
+    <!-- @caller lib/job720_web/controllers/observation_html.ex:121 (job720) --><!-- <Job720Web.ObservationHTML.block> lib/job720_web/controllers/observation_html.ex:217 (job720) -->
+    <nav data-phx-loc="256" class="obs-links">
       
-        <a data-phx-loc="217" href="https://job720.com/login?to=%2Fc%2Fdeepseek&amp;src=gh">点击进入DeepSeek完整在招情况 →</a>
+        <a data-phx-loc="258" href="https://job720.com/login?to=%2Fc%2Fdeepseek&amp;src=gh">点击进入DeepSeek完整在招情况 →</a>
       
     </nav>
   <!-- </Job720Web.ObservationHTML.block> -->
