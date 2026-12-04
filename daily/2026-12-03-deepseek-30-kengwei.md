@@ -115,7 +115,7 @@ _数的是 **2026-12-03** 这一天。_
 
 **接着看**
 
-- [点击进入DeepSeek完整在招情况 →](https://job720.com/login?to=%2Fc%2Fdeepseek&src=gh)
+- [点击进入DeepSeek完整在招情况 →](https://job720.com/c/deepseek?src=gh)
 
 
 ---
