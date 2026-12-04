@@ -1607,6 +1607,16 @@
       .obs-bullets li a:hover { color: #2563eb; text-decoration: underline; }
       /* 说理那段：与事实块之间留一口气，读者要知道"下面这句不是数" */
       .obs-ctx { margin: 18px 0 0; font-size: var(--t-md); line-height: var(--lh-loose); }
+      /* 小节标题（`heading` 块，2026-12-04 加）：整篇供稿靠它分层，
+         所以比正文大一档、加粗，并且与上一段之间留得比段间更大。刻度全取 token。 */
+      .obs-h { margin: 30px 0 6px; font-size: var(--t-lg); line-height: var(--lh-tight);
+        font-weight: 700; color: var(--fg); }
+      .obs-art .obs-h + .obs-ctx, .obs-art .obs-h + p { margin-top: 10px; }
+      /* 对照表（`table` 块，2026-12-05 加）：表体多是"公司名 + 两三个字的数"，
+         小屏没有下限就会被压成每列一字高 —— 所以给个下限，让 .cmpscroll 真去横向滚。
+         表本身的样式复用全站 `.tbl`，这里只补正文里那一点上间距。 */
+      .obs-art .cmpscroll { margin: 18px 0 0; }
+      .obs-tb { min-width: 660px; }
       /* 读数边界：这是口径，不是正文，所以压成灰底面板、字号降一档 */
       .obs-cv { margin: 26px 0 0; padding: 14px 16px; border: 1px solid var(--line);
         border-radius: var(--r-md); background: var(--chip); }
@@ -2647,6 +2657,15 @@
       </nav>
 
         <ul data-phx-loc="71" class="obs-list">
+
+            <li data-phx-loc="73" class="obs-row">
+              <a data-phx-loc="74" class="obs-title" href="daily/2026-12-04-ecoflow-80days.html">正浩创新80天：撤28条岗位，六周补176个坑</a>
+              <p data-phx-loc="75" class="obs-digest">在新能源“红海”中，有一家公司正在上演一场看似混乱、实则极有章法的“岗位大迁徙”。</p>
+              <p data-phx-loc="76" class="obs-date">
+                数的是 2026 年 12 月 4 日 ·
+                <a data-phx-loc="78" href="daily/2026-12-04-ecoflow-80days.md">markdown</a>
+              </p>
+            </li>
 
             <li data-phx-loc="73" class="obs-row">
               <a data-phx-loc="74" class="obs-title" href="daily/2026-12-03-deepseek-30-kengwei.html">DeepSeek 30个坑位背后，藏着AI巨头的未来野心</a>
